@@ -1,0 +1,27 @@
+#articulo-3{
+            color: green;
+        } 
+        h1
+        {
+            color: blue;
+        }
+        
+        h2{
+            color: peru;
+        }
+        
+    .texto-morado{
+        color: purple;
+    }
+    .texto-cyan{
+        color: cyan;
+    }
+    .texto-rosa{
+        color: pink;
+    }
+    .texto-naranja{
+        color: orange;
+    }
+    .texto-gris{
+        color: gray;
+    }
